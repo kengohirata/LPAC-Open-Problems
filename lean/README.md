@@ -12,7 +12,7 @@ To make auditing as easy and tamper-resistant as possible:
 - **`LPAC/Literature/`** — External cited theorems (`Koubek1974.lean` for Problem VIII(b)) packaged as explicit `Prop` hypotheses rather than global `axiom`s.
 - **`comparator/`** — Per-problem [`lake comparator`](https://github.com/leanprover/lean4) configurations verifying that each solution proves the exact definitional statement in `LPAC/Challenges/` using only Lean's three standard axioms: `["propext", "Quot.sound", "Classical.choice"]`.
 
-## Verified Theorems (21 `lake comparator` Targets — 20 with 0 External Assumptions)
+## Verified Theorems (22 `lake comparator` Targets — 21 with 0 External Assumptions)
 
 | Problem | Theorem(s) | External Assumptions | `lake comparator` |
 |---|---|---|---|
@@ -29,6 +29,7 @@ To make auditing as easy and tamper-resistant as possible:
 | **Problem VII** | `LPAC.Problem07.problem07_main` — Exact characterization $P_7 \iff (*)$ together with $\mathrm{ASC}_\infty \Rightarrow (*) \Rightarrow M_\infty$ (`Theorem VII.4.1` & `Theorem VII.1.1`) | None (0) | **PASS** |
 | **Problem VIII(a)** | `LPAC.Problem08a.problem08a_main.{u}` — Connected spaces in `TopCat.{u}` are replete and closed under small products and filtered colimits, yet not an injectivity class | None (0) | **PASS** |
 | **Problem VIII(b)** | `LPAC.Problem08b.problem08b_of_koubek` — Limit-closed non-orthogonality class in `TopCat.{0}` via long circles from `KoubekStiffFamily` (`Theorem VIII.3.3` & `Proposition VIII.4.1`) | `Koubek1974` (`Prop`) | **PASS** |
+| **Problem VIII(b) (`CompHaus`)** | `LPAC.Problem08CompHaus.problem08_comphaus_of_stiff_compact`, `problem08_comphaus_of_vp` — Compact long circles in `CompHaus.{0}` from any stiff compact Hausdorff family, and `VP ⇒` right-orthogonality characterization (`Theorem VIII.5.1`; 100% Mathlib defs) | None (0) | **PASS** |
 | **Problem X** | `LPAC.Problem10.problem10_main` — $\mathrm{WVP}_{\mathrm{cat}} \Rightarrow P_{10}$ and $P_{10} \Rightarrow$ every right orthogonality class in every LPAC is reflective (`Theorem X.1.1`) | None (0) | **PASS** |
 | **Problem XI(a)** | `LPAC.Problem11a.problem11a_main.{w, v, u}` — Every accessible category is co-wellpowered for extremal/strong epimorphisms in ZFC (`Theorem XI.1.1`; 100% Mathlib defs) | None (0) | **PASS** |
 | **Problem XI(b)** | `LPAC.Problem11b.problem11b_pure_iff`, `problem11b_asc`, `problem11b_high_rank_pure_epi` — `Lemma XI.2.1`, $\mathrm{ASC}_\infty \Rightarrow P_{11b}$ (`Corollary XI.3.1`), and high-rank pure epimorphisms are isomorphisms (`Corollary XI.3.2`) | None (0) | **PASS** |

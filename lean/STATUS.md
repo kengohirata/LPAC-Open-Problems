@@ -1,13 +1,13 @@
 # LPAC Open Problems — Lean 4 Formalization Status
 
-> **Resume instructions**: Run `cd lean && lake build LPAC && ./scripts/verify.sh --all` to re-verify all 21 comparator targets.
+> **Resume instructions**: Run `cd lean && lake build LPAC && ./scripts/verify.sh --all` to re-verify all 22 comparator targets.
 
 ## Toolchain & Architecture
 - **Lean / Mathlib**: `v4.36.0` (`lean-toolchain`, `lakefile.toml`)
 - **Verification**: `lake comparator` (`comparator/*.json`), permitted axioms: `["propext", "Quot.sound", "Classical.choice"]`
 - **Orchestration**: Gemini (design, `Defs/`, `Challenges/`, `Literature/`, Blueprints, `comparator` verification) + parallel `codex exec -m gpt-6.2-sol -c model_reasoning_effort='"high"'` (proof bodies in `Solutions/` and `Shared/`).
 
-## Progress Dashboard (21 / 21 Targets Verified)
+## Progress Dashboard (22 / 22 Targets Verified)
 
 | Problem | Scope | External Assumptions | Status | Comparator |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@
 | Problem VII | Exact characterization $P_7 \iff (*)$ + $\mathrm{ASC}_\infty \Rightarrow (*) \Rightarrow M_\infty$ (`Theorem VII.4.1` & `VII.1.1`) | None (0) | `[x]` Complete | **PASS** |
 | Problem VIII(a) | Connected spaces in `TopCat.{u}` (replete, products, filtered colimits, not injectivity class) | None (0) | `[x]` Complete | **PASS** |
 | Problem VIII(b) | Long circles from `KoubekStiffFamily` (`Theorem VIII.3.3` & `Proposition VIII.4.1`) | `Koubek1974` (`Prop`) | `[x]` Complete | **PASS** |
+| Problem VIII(b) (`CompHaus`) | Compact long circles in `CompHaus.{0}` + `VP ⇒` right orthogonality (`Theorem VIII.5.1`; 0 custom defs) | None (0) | `[x]` Complete | **PASS** |
 | Problem X | $\mathrm{WVP}_{\mathrm{cat}} \Rightarrow P_{10}$ and $P_{10} \Rightarrow$ right orthogonality classes in LPAC are reflective (`Theorem X.1.1`) | None (0) | `[x]` Complete | **PASS** |
 | Problem XI(a) | Accessible categories are co-wellpowered for extremal/strong epis in ZFC (`Theorem XI.1.1`; 0 custom defs) | None (0) | `[x]` Complete | **PASS** |
 | Problem XI(b) | `Lemma XI.2.1` + $\mathrm{ASC}_\infty \Rightarrow P_{11b}$ (`Corollary XI.3.1`) + high-rank pure epis are isos (`Corollary XI.3.2`) | None (0) | `[x]` Complete | **PASS** |

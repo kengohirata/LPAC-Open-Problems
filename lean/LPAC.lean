@@ -20,3 +20,4 @@ import LPAC.Solutions.Problem14
 import LPAC.Solutions.Problem08b
 import LPAC.Solutions.Problem10
 import LPAC.Solutions.Problem03Positive
+import LPAC.Solutions.Problem08CompHaus
