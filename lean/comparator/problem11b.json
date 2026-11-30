@@ -1,0 +1,11 @@
+{
+  "challenge_module": "LPAC.Challenges.Problem11b",
+  "solution_module": "LPAC.Solutions.Problem11b",
+  "theorem_names": [
+    "LPAC.Problem11b.problem11b_pure_iff",
+    "LPAC.Problem11b.problem11b_asc",
+    "LPAC.Problem11b.problem11b_high_rank_pure_epi"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

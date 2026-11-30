@@ -1,0 +1,7 @@
+{
+  "challenge_module": "LPAC.Challenges.Problem04Lower",
+  "solution_module": "LPAC.Solutions.Problem04Lower",
+  "theorem_names": ["LPAC.Problem04Lower.problem04_lower"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

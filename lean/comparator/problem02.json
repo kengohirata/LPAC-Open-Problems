@@ -1,0 +1,7 @@
+{
+  "challenge_module": "LPAC.Challenges.Problem02",
+  "solution_module": "LPAC.Solutions.Problem02",
+  "theorem_names": ["LPAC.Problem02.problem02_main"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

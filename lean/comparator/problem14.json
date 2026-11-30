@@ -1,0 +1,10 @@
+{
+  "challenge_module": "LPAC.Challenges.Problem14",
+  "solution_module": "LPAC.Solutions.Problem14",
+  "theorem_names": [
+    "LPAC.Problem14.problem14_small_target",
+    "LPAC.Problem14.problem14_set_of_targets"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

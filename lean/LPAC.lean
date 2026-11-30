@@ -11,3 +11,11 @@ import LPAC.Solutions.Problem06
 import LPAC.Solutions.Problem01Upper
 import LPAC.Solutions.Problem07
 import LPAC.Solutions.Problem04Ab
+import LPAC.Solutions.Problem11b
+import LPAC.Solutions.Problem04Lower
+import LPAC.Solutions.Problem05
+import LPAC.Solutions.Problem02
+import LPAC.Solutions.Problem04Upper
+import LPAC.Solutions.Problem14
+import LPAC.Solutions.Problem08b
+import LPAC.Solutions.Problem10
