@@ -1,13 +1,13 @@
 # LPAC Open Problems — Lean 4 Formalization Status
 
-> **Resume instructions**: Run `cd lean && lake build LPAC && ./scripts/verify.sh --all` to re-verify all 20 comparator targets.
+> **Resume instructions**: Run `cd lean && lake build LPAC && ./scripts/verify.sh --all` to re-verify all 21 comparator targets.
 
 ## Toolchain & Architecture
 - **Lean / Mathlib**: `v4.36.0` (`lean-toolchain`, `lakefile.toml`)
 - **Verification**: `lake comparator` (`comparator/*.json`), permitted axioms: `["propext", "Quot.sound", "Classical.choice"]`
 - **Orchestration**: Gemini (design, `Defs/`, `Challenges/`, `Literature/`, Blueprints, `comparator` verification) + parallel `codex exec -m gpt-6.2-sol -c model_reasoning_effort='"high"'` (proof bodies in `Solutions/` and `Shared/`).
 
-## Progress Dashboard (20 / 20 Targets Verified)
+## Progress Dashboard (21 / 21 Targets Verified)
 
 | Problem | Scope | External Assumptions | Status | Comparator |
 |---|---|---|---|---|
@@ -15,7 +15,8 @@
 | Problem I & II (Lower) | Common counterexample (`Theorem I.6.1` + `Lemma I.2.1`) | None (0) | `[x]` Complete | **PASS** |
 | Problem I (Upper) | `ASC_infty ⇒` small colocalizations coreflective (`Proposition I.4.1`) + slice initiality (`Lemma I.5.1`) | None (0) | `[x]` Complete | **PASS** |
 | Problem II | $\mathrm{WVP}_{\mathrm{cat}} \Rightarrow P_{2a} \Rightarrow P_{2b} \Rightarrow M_\infty$ (`Theorem II.1.1` & `Proposition I.5.2`) | None (0) | `[x]` Complete | **PASS** |
-| Problem III | Full ZFC counterexample (cocomplete, f.g. strong generator, not co-wellpowered / no small dense subcat) | None (0) | `[x]` Complete | **PASS** |
+| Problem III (Counterexample) | Full ZFC counterexample (cocomplete, f.g. strong generator, not co-wellpowered / no small dense subcat) | None (0) | `[x]` Complete | **PASS** |
+| Problem III (Positive) | `Lemma III.4.1` + `Corollary III.5.2` + self-contained ZFC `Proposition III.5.3` (1)(2) + `Corollary III.5.5` | None (0) | `[x]` Complete | **PASS** |
 | Problem IV (Upper) | $M_\infty \Rightarrow P_4$ via `Meas k` partition + `IWins` Shelah labeled trees + extension lemma (`Proposition IV.2.2` & `IV.3.1`) | None (0) | `[x]` Complete | **PASS** |
 | Problem IV (Lower) | No uncountable strongly inaccessible $\Rightarrow \neg P_4$ via ordinal coding + 5-sort finite quiver (`Lemma IV.4.1` & `Proposition IV.4.1`) | None (0) | `[x]` Complete | **PASS** |
 | Problem IV (`Ab`) | Full ZFC theorem in `AddCommGrpCat.{0}` + reflection bound $\mu^{\aleph_0}$ (`Proposition IV.5.1`; 0 custom defs) | None (0) | `[x]` Complete | **PASS** |

@@ -12,14 +12,15 @@ To make auditing as easy and tamper-resistant as possible:
 - **`LPAC/Literature/`** — External cited theorems (`Koubek1974.lean` for Problem VIII(b)) packaged as explicit `Prop` hypotheses rather than global `axiom`s.
 - **`comparator/`** — Per-problem [`lake comparator`](https://github.com/leanprover/lean4) configurations verifying that each solution proves the exact definitional statement in `LPAC/Challenges/` using only Lean's three standard axioms: `["propext", "Quot.sound", "Classical.choice"]`.
 
-## Verified Theorems (20 `lake comparator` Targets — 19 with 0 External Assumptions)
+## Verified Theorems (21 `lake comparator` Targets — 20 with 0 External Assumptions)
 
 | Problem | Theorem(s) | External Assumptions | `lake comparator` |
 |---|---|---|---|
 | **Problem I & II (Lower)** | `LPAC.Problem01_02.problem01_02_counterexample` — Common presheaf counterexample (`Theorem I.6.1` + `Lemma I.2.1` in `LPAC/Shared/EndSetEval.lean`) | None (0) | **PASS** |
 | **Problem I (Upper)** | `LPAC.Problem01Upper.problem01_asc_upper`, `problem01_slice_initial` — `ASC_infty ⇒` small colocalizations coreflective (`Proposition I.4.1`) + slice initiality (`Lemma I.5.1`) | None (0) | **PASS** |
 | **Problem II** | `LPAC.Problem02.problem02_main` — Full chain $\mathrm{WVP}_{\mathrm{cat}} \Rightarrow P_{2a} \Rightarrow P_{2b} \Rightarrow M_\infty$ (`Theorem II.1.1` & `Proposition I.5.2`) | None (0) | **PASS** |
-| **Problem III** | `LPAC.Problem03.problem03_main` — Cocomplete locally small category with a f.g. strong generator, proper class of strong epimorphic quotients of `0`, no essentially small dense subcategory, neither accessible nor locally presentable | None (0) | **PASS** |
+| **Problem III (Counterexample)** | `LPAC.Problem03.problem03_main` — Cocomplete locally small category with a f.g. strong generator, proper class of strong epimorphic quotients of `0`, no essentially small dense subcategory, neither accessible nor locally presentable | None (0) | **PASS** |
+| **Problem III (Positive)** | `LPAC.Problem03Positive.problem03_units_orthogonality`, `problem03_strong_quotients_mod`, `problem03_criterion`, `problem03_axiomatizable` — Reflection units = right orthogonality (`Lemma III.4.1`), strong quotients in `Mod(T)` (`Corollary III.5.2`), self-contained ZFC local presentability criterion (`Proposition III.5.3` (1) & (2)), and axiomatizable case (`Corollary III.5.5`) | None (0) | **PASS** |
 | **Problem IV (Upper)** | `LPAC.Problem04Upper.problem04_upper` — $M_\infty \Rightarrow P_4$ via partition theorem $\Theta \to (\omega)^{<\omega}_\gamma$, Shelah's labeled-tree theorem, and presheaf extension lemma (`Proposition IV.2.2` & `IV.3.1`) | None (0) | **PASS** |
 | **Problem IV (Lower)** | `LPAC.Problem04Lower.problem04_lower` — No uncountable strongly inaccessible cardinal $\Rightarrow \neg P_4$ via ordinal coding and a 5-sort finite quiver (`Lemma IV.4.1` & `Proposition IV.4.1`) | None (0) | **PASS** |
 | **Problem IV (`Ab`)** | `LPAC.Problem04Ab.problem04_ab` — In ZFC, every limit- and countable-ascending-union-closed full replete subcategory of `AddCommGrpCat.{0}` is reflective with reflection bound $\le (\max(\aleph_0, |X|))^{\aleph_0}$ (`Proposition IV.5.1`; 100% Mathlib defs) | None (0) | **PASS** |

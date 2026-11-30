@@ -1,0 +1,12 @@
+{
+  "challenge_module": "LPAC.Challenges.Problem03Positive",
+  "solution_module": "LPAC.Solutions.Problem03Positive",
+  "theorem_names": [
+    "LPAC.Problem03Positive.problem03_units_orthogonality",
+    "LPAC.Problem03Positive.problem03_strong_quotients_mod",
+    "LPAC.Problem03Positive.problem03_criterion",
+    "LPAC.Problem03Positive.problem03_axiomatizable"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
