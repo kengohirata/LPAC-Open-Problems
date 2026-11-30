@@ -1,0 +1,10 @@
+{
+  "challenge_module": "LPAC.Challenges.Problem01Upper",
+  "solution_module": "LPAC.Solutions.Problem01Upper",
+  "theorem_names": [
+    "LPAC.Problem01Upper.problem01_asc_upper",
+    "LPAC.Problem01Upper.problem01_slice_initial"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
