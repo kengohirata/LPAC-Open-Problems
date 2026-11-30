@@ -1,7 +1,7 @@
 # AI-Assisted Notes and Lean 4 Formalization on the Open Problems in *Locally Presentable and Accessible Categories*
 
 > [!NOTE]
-> **Partial machine verification in Lean 4:** The object-level proofs across Problems I–XV (22 `lake comparator`-verified targets, zero `sorry`s, standard Lean axioms only) have now been formally verified in [`lean/`](lean/README.md). However, the raw exploratory notes in `No.N/`, the metamathematical/forcing arguments (e.g., $L[A]$, Easton class forcing, extendible embeddings $V_\alpha \to V_\beta$, Lévy-hierarchy reflection, and Gödel incompleteness separations), and the literature survey have **not** yet undergone independent human peer review.
+> **Partial machine verification in Lean 4:** The object-level proofs across Problems I–XV (22 `lake comparator`-verified targets, zero `sorry`s, standard Lean axioms only) have now been formally verified in [`lean/`](lean/README.md). However, the raw exploratory notes in `No.N/`, the metamathematical/forcing arguments (e.g., $`L[A]`$, Easton class forcing, extendible embeddings $`V_\alpha \to V_\beta`$, Lévy-hierarchy reflection, and Gödel incompleteness separations), and the literature survey have **not** yet undergone independent human peer review.
 >
 > **No priority or novelty is claimed at this stage.** The literature review is still incomplete, so some results may already be known in published work.
 
@@ -29,12 +29,12 @@ $P_n$ denotes a positive answer to Problem $n$. "Known before" lists published r
 | No. | Claimed answer | Known before | Claimed in the notes (unverified) |
 |---|---|---|---|
 | 1 | Independent of ZFC | VP $\Rightarrow P_1$ | $`\mathrm{ASC}_\infty`$, $`\Pi_2\text{-}\mathrm{strong}_\infty \Rightarrow P_1 \Rightarrow M_\infty`$ |
-| 2(a) | Independent of ZFC | VP $\Rightarrow P_{2a} \Rightarrow M_\infty$ | WVP $\Rightarrow P_{2a}$ |
-| 2(b) | Independent of ZFC | VP $\Rightarrow P_{2b}$ | WVP $\Rightarrow P_{2b} \Rightarrow M_\infty$ |
-| 3 | False | — | $\neg P_3$ in ZFC |
-| 4 | Independent of ZFC | WVP $\Rightarrow P_4$ | $M_\infty \Rightarrow P_4$; $\neg P_4$ in $L$ without inaccessibles |
-| 5(a) | Equivalent to WVP | $P_{5a} \Leftrightarrow$ WVP (Przeździecki) | — |
-| 5(b) | Equivalent to WVP | WVP $\Rightarrow P_{5b}$ | $P_{5b} \Rightarrow P_{5a}$ (elementary), so $P_{5b} \Leftrightarrow$ WVP |
+| 2(a) | Independent of ZFC | VP $`\Rightarrow P_{2a} \Rightarrow M_\infty`$ | WVP $`\Rightarrow P_{2a}`$ |
+| 2(b) | Independent of ZFC | VP $`\Rightarrow P_{2b}`$ | WVP $`\Rightarrow P_{2b} \Rightarrow M_\infty`$ |
+| 3 | False | — | $`\neg P_3`$ in ZFC |
+| 4 | Independent of ZFC | WVP $`\Rightarrow P_4`$ | $`M_\infty \Rightarrow P_4`$; $`\neg P_4`$ in $L$ without inaccessibles |
+| 5(a) | Equivalent to WVP | $`P_{5a} \Leftrightarrow`$ WVP (Przeździecki) | — |
+| 5(b) | Equivalent to WVP | WVP $`\Rightarrow P_{5b}`$ | $`P_{5b} \Rightarrow P_{5a}`$ (elementary), so $`P_{5b} \Leftrightarrow`$ WVP |
 | 6 | Equivalent to VP | VP $\Rightarrow P_6 \Rightarrow$ WVP | $P_6 \Rightarrow$ VP |
 | 7 | Independent of ZFC | WVP $\Rightarrow P_7$ (book, Wilson) | $`\mathrm{ASC}_\infty \Rightarrow P_7 \Rightarrow M_\infty`$ |
 | 8(a) | False | $\neg P_{8a}$ follows from AHS, Rem. 9.26 | — |
