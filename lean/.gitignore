@@ -1,0 +1,8 @@
+.lake/
+*.olean
+*.ilean
+*.c
+*.o
+*.trace
+*.log
+/comparator/*.export

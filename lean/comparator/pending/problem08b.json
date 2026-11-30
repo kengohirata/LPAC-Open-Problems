@@ -1,0 +1,7 @@
+{
+  "challenge_module": "LPAC.Challenges.Problem08b",
+  "solution_module": "LPAC.Solutions.Problem08b",
+  "theorem_names": ["LPAC.Problem08b.problem08b_of_koubek"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
