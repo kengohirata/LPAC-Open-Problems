@@ -1,4 +1,6 @@
-# AI-Assisted Notes and Lean 4 Formalization on the Open Problems in *Locally Presentable and Accessible Categories*
+# AI-Assisted Notes, Preprint, and Lean 4 Formalization on the Open Problems in *Locally Presentable and Accessible Categories*
+
+**Preprint:** *Sixteen Problems on Locally Presentable and Accessible Categories* — [`hexagon:2611.01442`](https://hexagonmath.org/2611.01442) (submitted to Hexagon; pending moderation).
 
 > [!NOTE]
 > **Partial machine verification in Lean 4:** The object-level proofs across Problems I–XV (22 `lake comparator`-verified targets, zero `sorry`s, standard Lean axioms only) have now been formally verified in [`lean/`](lean/README.md). However, the raw exploratory notes in `No.N/`, the metamathematical/forcing arguments (e.g., $`L[A]`$, Easton class forcing, extendible embeddings $`V_\alpha \to V_\beta`$, Lévy-hierarchy reflection, and Gödel incompleteness separations), and the literature survey have **not** yet undergone independent human peer review.

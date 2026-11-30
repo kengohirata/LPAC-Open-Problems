@@ -1,6 +1,6 @@
 # LPAC Open Problems — Lean 4 Formalization
 
-Lean 4 (`v4.36.0`) + Mathlib (`v4.36.0`) formalization of the object-level results on the 16 Open Problems from Adámek & Rosický, *Locally Presentable and Accessible Categories* (1994).
+Lean 4 (`v4.36.0`) + Mathlib (`v4.36.0`) formalization of the object-level results on the 16 Open Problems from Adámek & Rosický, *Locally Presentable and Accessible Categories* (1994), accompanying the preprint [`hexagon:2611.01442`](https://hexagonmath.org/2611.01442).
 
 ## Trust & Verification Architecture
 
